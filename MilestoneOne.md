@@ -47,7 +47,7 @@ The following sections describe the system's use cases in more detail, as seen f
 ## Patient Use Cases
 Figure 1, below, outlines the use cases that may be executed by a patient using the system. Tables 1-5 describe each use case in more detail.
 
-![Use Case Diagram](UCDs/Patient_UCD.png)
+![Use Case Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/UCDs/Patient_UCD.png)
 
 **Figure 1:** A Use Case Diagram describing the Mister Ed system from the perspective of the Patient actor.
 
@@ -119,7 +119,7 @@ Figure 1, below, outlines the use cases that may be executed by a patient using 
 ## Medical Staff Use Cases
 Figure 2, below, outlines the use cases that may be followed by medical staff when using the system. Tables 6-9 describe each use case in more detail.
 
-![Use Case Diagram](UCDs/medical_staff.png)
+![Use Case Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/UCDs/medical_staff.png)
 
 **Figure 2:** A Use Case Diagram describing the Mister Ed system from the perspective of the Medical Staff actor.
 
@@ -177,7 +177,7 @@ Figure 2, below, outlines the use cases that may be followed by medical staff wh
 ## Admin Use Cases
 Figure 3, below, outlines the use cases that may be executed by a system admin. Tables 10-14 describe each use case in more detail.
 
-![Use Case Diagram](UCDs/Admin_UCD.png)
+![Use Case Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/UCDs/Admin_UCD.png)
 
 **Figure 3:** A Use Case Diagram describing the Mister Ed system from the perspective of the Admin actor.
 
@@ -244,7 +244,7 @@ Figure 3, below, outlines the use cases that may be executed by a system admin. 
 ## System Database Use Cases
 Figure 4, below, outlines the use cases that may be executed by the system database. Tables 15-19 describe each use case in more detail.
 
-![Use Case Diagram](UCDs/Database_UCD.png)
+![Use Case Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/UCDs/Database_UCD.png)
 
 **Figure 4:** A Use Case Diagram describing the Mister Ed system from the perspective of the System Database actor.
 
@@ -322,7 +322,7 @@ Figure 4, below, outlines the use cases that may be executed by the system datab
 Figure 5, below, outlines the use cases that may be executed by the Call Center. Tables 20-23 describe each use case in more detail.
 
 
-![Use Case Diagram](UCDs/CallCenter_UCD.png)
+![Use Case Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/UCDs/CallCenter_UCD.png)
 
 **Figure 5:** A Use Case Diagram describing the Mister Ed system from the perspective of the Call Center actor.
 
