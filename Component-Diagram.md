@@ -1,4 +1,4 @@
-# Mister Ed Collaboration Diagrams
+# Mister Ed Component Diagram
 
 ![Class Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/ComponentDiagram.png)
 
