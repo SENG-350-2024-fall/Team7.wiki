@@ -16,3 +16,4 @@
 - add functionality for call center employee user use cases
 - allow call center users to accept calls and view patient symptoms, as well as contact nearby EDs 
 - improve and flesh out existing use case workflows by adding branching paths and more detail to, e.g., triage recommendations 
+- ensure smooth integration between components
