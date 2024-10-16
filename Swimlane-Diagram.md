@@ -1,0 +1,3 @@
+The swimlane diagram shows the interactions between the Patient, Medical Staff, Admin, Call Center, and System Database within the Mister Ed medical information system. Each actor performs specific tasks, such as patients entering symptoms, medical staff reviewing them, and call center staff managing patient notifications. The admin manages user profiles and access, while the system database stores patient data, calculates ED wait times, and updates the call center. The diagram highlights how these roles work together to optimize patient flow in emergency departments.
+
+![swimlaneM2](https://github.com/user-attachments/assets/074fa3ef-2cb2-4e2d-890b-ecae9b597fbb)
