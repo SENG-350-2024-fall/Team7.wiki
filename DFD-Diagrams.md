@@ -5,7 +5,7 @@ The Level 0 Data Flow Diagram (DFD) for the Mister Ed system depicts the major p
 ![Level0DFD drawio](https://github.com/user-attachments/assets/01360dc3-92fb-4d53-8004-496c1d096338)
 
 
-## Level 1 DFD
+# Level 1 DFD
 The Level 1 Data Flow Diagram (DFD) for the Mister Ed system breaks down the main processes within the system into four sub-processes: Manage Login, Manage Symptoms, View Wait Time, and Manage User Profiles. These processes handle interactions such as patient registration, symptom input, and wait time management. The system interacts with external actors—Patient, Medical Staff, Admin, and Call Center—as well as the Database to store and retrieve patient information, questionnaire responses, and wait times. This diagram provides more detailed insight into the internal operations of the Mister Ed system and its key data flows.
 
 ![Level1DFD drawio](https://github.com/user-attachments/assets/bd8f7f97-3658-4d81-9167-2d5e2285d242)
