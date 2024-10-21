@@ -1,6 +1,6 @@
 # Mister Ed Deployment Diagram
 
-The below deployment diagram illustrates the physical architecture of the planned Mister Ed system.  It also shows the distribution of processing and how the software and hardware components of the system connect. 
+The deployment diagram in Figure 1 illustrates the physical architecture of the planned Mister Ed system.  It also shows the distribution of processing and how the software and hardware components of the system connect. 
 
 ![Deployment Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/DeploymentDiagram.png)
 
