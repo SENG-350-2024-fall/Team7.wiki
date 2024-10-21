@@ -1,5 +1,4 @@
 ## Contributions
-##### **Table 24**: Contributions.
 | Member Name          | Main Contribution Section                                | Code Contributions |
 |----------------------|----------------------------------------------------------|--------------------|
 |Luca Bolzonello       |  Sequence and Deployment Models  |  Browse ED functionality and Triage Recommendation page  |
