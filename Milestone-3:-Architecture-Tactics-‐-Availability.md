@@ -11,7 +11,11 @@ To address these questions, we decided to implement the architecture tactics out
 
 Once implemented, we can test whether this quality attribute will be met by allowing the system to run for at least a week, then calculating the achieved Availability Percentage: $Availability$ = 100% x $(TotalTime - Downtime)/TotalTime$. Our objective would be to achieve an availability of at least 98%.
 
-## Exception Handling (addresses question 1, above)
+## Exception Handling
+
+To help address unexpected user behaviour when using the "Find Nearest Emergency Department" functionality we decided to use exception handling.
+
+The unexpected behaviour handled is when the patient doesn't allow the system to access their current location from their browser. In the previous design this would result in the patient not being able to the "Find Nearest Emergency Department" functionality.  We decided to handle this by adding the option for the patient to type in their current location.  We then implemented a try/except block to attempt getting a patient's current location from the browser, and if that fails then it notifies them that they must type in their location.
 
 
 ## Heartbeat (addresses question 2, above)
