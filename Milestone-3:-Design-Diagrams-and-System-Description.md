@@ -11,8 +11,12 @@ We decided that the following aspect of our system, although desirable in an ide
 ## Activity Model - Lachlan
 
 
-## Class Model - Paisley
-The class model was updated for this iteration as during system implementation we discovered there were important class attributes that were required in the system code but not documented in the class model. The changes required where additional attributes in the Patient and Triage classes. We realized that the Mister Ed system and Medical Staff would require more information about patients than what was provided currently to make accurate assesments on whether the patient should go to the hospital. The additional attributes added to Patient were PriorMedicalConditions, Allergies, and CurrentMedications. The additional attributes added to Triage were SymptomType, SymptomAffectedArea, and SymptomDuration, while the more general Symptoms attribute was removed.
+## Class Model
+The class model was updated for this iteration as during system implementation we discovered there were important class attributes that were required in the system code but not documented in the class model. The changes required where additional attributes in the Patient and Triage classes. We realized that the Mister Ed system and Medical Staff would require more information about patients than what was provided currently to make accurate assesments on whether the patient should go to the hospital. The additional attributes added to Patient were PriorMedicalConditions, Allergies, and CurrentMedications. The additional attributes added to Triage were SymptomType, SymptomAffectedArea, and SymptomDuration, while the more general Symptoms attribute was removed. The updated diagram can be seen in Figure X.
+
+![Updated Class Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/ClassDiagram.png)
+
+**Figure X:** The updated version of the Class Diagram for the Mr Ed system.
 
 ## Collaboration Model
 We modified the Call Centre Employee Collaboration model by removing action 1.4: "Notify of Incoming Patient", which led to an External DB, to be in line with the updated system description. The updated diagram can be seen in Figure 1.
@@ -36,7 +40,11 @@ We modified the Call Centre Employee Collaboration model by removing the "Extern
 
 
 ## Entity Relationship Model - Paisley
+The entity relationship model was updated for this iteration as during system implementation we discovered there were important class attributes that were required in the system code but not documented in the class model. These changes made to the class model required extra attributes to be stored in the database, affecting the ERD. The additional attributes added to Patient were PriorMedicalConditions, Allergies, and CurrentMedications. The additional attributes added to Triage were SymptomType, SymptomAffectedArea, and SymptomDuration, while the more general Symptoms attribute was removed. The updated diagram can be seen in Figure X.
 
+![Updated Entity Relationship Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/ERD.png)
+
+**Figure X:** The updated version of the Entity Relationship Diagram for the Mr Ed system.
 
 ## Sequence Model - Luca
 
