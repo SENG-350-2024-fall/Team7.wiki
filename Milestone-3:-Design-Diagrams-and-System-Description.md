@@ -6,29 +6,29 @@ The following sections describe the changes we made to the existing Mister Ed Sy
 # UML Diagrams
 
 
-## Activity Model
+## Activity Model - Lachlan
 
 
-## Class Model
+## Class Model - Paisley
 
 
-## Collaboration Model
+## Collaboration Model - Tristan
 
 
-## Component Model
+## Component Model - Tristan
 
 
-## Data Flow Model
+## Data Flow Model - Tay + Lachlan
 
 
-## Deployment Model
+## Deployment Model - Luca
 
 
-## Entity Relationship Model
+## Entity Relationship Model - Paisley
 
 
-## Sequence Model
+## Sequence Model - Luca
 
 
-## State Machine Model
+## State Machine Model - Tay
 
