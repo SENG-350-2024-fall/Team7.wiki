@@ -27,6 +27,8 @@ To help address system outages or failures, we will introduce a Redundant Spare 
 Due to time constraints and how difficult it was to set up just a single database, we have decided that it would not be feasible to implement this tactic during this milestone.
 
 ## Monitor (addresses question 4, above)
+In order to monitor and address slowdowns we developed the monitoring of login time for users of the Mr Ed system. This measure will provide the system admins a gauge of if the site has slowed down compared to usual. Average login time increasing suddenly by a large amount could indicate the system is under stress it is not able to handle and may fail soon. Logging in is an essential part of the Mr Ed system as no actions can be taken by any user before logging in so it is a process that can be consistently measured which is why we chose to monitor it. 
 
+The monitor tactic was implemented by recording each user's login time and recalculating the average to determine the average login time for all users. Login time is measured between the user clicking the "Log in" button and the UI loading on the next page. This average is displayed to admin accounts to ensure they are able to check site status and slowdowns.
 
 ## Retry (addresses question 5, above)
