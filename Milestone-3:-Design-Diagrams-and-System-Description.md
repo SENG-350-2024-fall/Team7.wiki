@@ -1,7 +1,9 @@
 The following sections describe the changes we made to the existing Mister Ed System Description and UML Diagrams. Each section explains why we did or did not make changes for this milestone, and, if we did make changes, describes how that section was changed.
 
 # System Description
+We decided that the following aspect of our system, although desirable in an ideal solution, would not be feasible for us to implement for this project.
 
+**Communicating with ED databases**: although this would be the ideal implementation for the system, we have decided that it isn't feasible for our system to communicate with external DBs. Instead, we will simulate communication by hard-coding wait times and capacity percentages.
 
 # UML Diagrams
 
@@ -10,12 +12,21 @@ The following sections describe the changes we made to the existing Mister Ed Sy
 
 
 ## Class Model - Paisley
-The class model was updated for this iteration as during system implementation we discovered there were important class attributes that were required in the system code but not documented in the class model. The changes required where additional attributes in the Patient and Triage classes. We realized that the Mr Ed system and Medical Staff would require more information about patients than what was provided currently to make accurate assesments on whether the patient should go to the hospital. The additional attributes added to Patient were PriorMedicalConditions, Allergies, and CurrentMedications. The additional attributes added to Triage were SymptomType, SymptomAffectedArea, and SymptomDuration, while the more general Symptoms attribute was removed.
+The class model was updated for this iteration as during system implementation we discovered there were important class attributes that were required in the system code but not documented in the class model. The changes required where additional attributes in the Patient and Triage classes. We realized that the Mister Ed system and Medical Staff would require more information about patients than what was provided currently to make accurate assesments on whether the patient should go to the hospital. The additional attributes added to Patient were PriorMedicalConditions, Allergies, and CurrentMedications. The additional attributes added to Triage were SymptomType, SymptomAffectedArea, and SymptomDuration, while the more general Symptoms attribute was removed.
 
-## Collaboration Model - Tristan
+## Collaboration Model
+We modified the Call Centre Employee Collaboration model by removing action 1.4: "Notify of Incoming Patient", which led to an External DB, to be in line with the updated system description. The updated diagram can be seen in Figure 1.
 
+![Updated Call Centre Employee Collaboration Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/CollaborationDiagrams/CallCentreCollabUpdated.png)
 
-## Component Model - Tristan
+**Figure 1:** The updated version of the Collaboration Diagram for the Call Center Employee actor.
+
+## Component Model
+We modified the Call Centre Employee Collaboration model by removing the "External ED" subsystem to keep it in line with the updated system description. The updated diagram can be seen in Figure 2.
+
+![Updated Component Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/ComponentDiagramUpdated.png)
+
+**Figure 2:** The updated version of the Component Diagram for the Mister Ed system.
 
 
 ## Data Flow Model - Tay + Lachlan
