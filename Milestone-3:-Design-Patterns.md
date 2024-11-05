@@ -22,8 +22,11 @@ In the context of our Mr Ed system, the Decorator Pattern has been used to exten
 
 
 ## State Pattern
+The State Pattern is a behavioural design pattern that allows an object to act similarly to a finite state machine: the object changes its behaviour according to internal state changes. This pattern involves a set of state classes that each implement a state interface and override each of the methods according to the desired behaviour of the particular state. Crucially, every class has its own method override that changes the current state, and each state is accessible from at least one other state. This improves the maintainability of the code by facilitating the addition of (possibly many) new states. 
 
+We implemented this pattern in the context of Medical Staff having different "states" when reviewing patient triage results: Assigned and Unassigned. In the `UnassignedSate`, the user cannot view patient medical information or provide a recommendation to the patient, while the `AssignedState` allows them to enjoy both of these functionalities. Its implementation can be found in the [TriageReview.jsx](https://github.com/SENG-350-2024-fall/Team7/blob/main/mr_ed/src/components/TriageReview.jsx) component. This design pattern will facilitate the addition of new states in the event of changing requirements. 
+
+It should be noted that the current implementation does not include a state interface, as interfaces are not usable in JSX. The solution is to modify this file to be TSX, but we have left that to a future milestone.
 
 ## Template Pattern
-
 
