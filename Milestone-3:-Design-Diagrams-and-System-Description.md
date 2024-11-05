@@ -11,37 +11,34 @@ We decided that the following aspect of our system, although desirable in an ide
 ## Activity Model 
 The activity model for Milestone 2 remained unchanged because the core workflow and interactions between the system's actors and components stayed consistent with the initial design. The foundational processes—such as user authentication, triage assessment, database access, and the flow of patient and system information—continued to align with the project’s requirements and objectives. As a result, there was no need to modify the roles or responsibilities assigned to each component. Maintaining the same diagram reflects that our system’s architecture was well-planned and resilient enough to handle additional features or refinements without requiring structural changes to the overall interaction flow.
 
-![swimlaneM2](https://github.com/user-attachments/assets/074fa3ef-2cb2-4e2d-890b-ecae9b597fbb)
-
-**Figure 1:** The updated version of the Class Diagram for the Mr Ed system.
 
 ## Class Model
 The class model was updated for this iteration as during system implementation we discovered there were important class attributes that were required in the system code but not documented in the class model. The changes required where additional attributes in the Patient and Triage classes. We realized that the Mister Ed system and Medical Staff would require more information about patients than what was provided currently to make accurate assesments on whether the patient should go to the hospital. The additional attributes added to Patient were PriorMedicalConditions, Allergies, and CurrentMedications. The additional attributes added to Triage were SymptomType, SymptomAffectedArea, and SymptomDuration, while the more general Symptoms attribute was removed. The updated diagram can be seen in Figure X.
 
 ![Updated Class Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/ClassDiagram.png)
 
-**Figure X:** The updated version of the Class Diagram for the Mr Ed system.
+**Figure 1:** The updated version of the Class Diagram for the Mr Ed system.
 
 ## Collaboration Model
 We modified the Call Centre Employee Collaboration model by removing action 1.4: "Notify of Incoming Patient", which led to an External DB, to be in line with the updated system description. The updated diagram can be seen in Figure 1.
 
 ![Updated Call Centre Employee Collaboration Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/CollaborationDiagrams/CallCentreCollabUpdated.png)
 
-**Figure 1:** The updated version of the Collaboration Diagram for the Call Center Employee actor.
+**Figure 2:** The updated version of the Collaboration Diagram for the Call Center Employee actor.
 
 ## Component Model
 We modified the Call Centre Employee Collaboration model by removing the "External ED" subsystem to keep it in line with the updated system description. The updated diagram can be seen in Figure 2.
 
 ![Updated Component Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/ComponentDiagramUpdated.png)
 
-**Figure 2:** The updated version of the Component Diagram for the Mister Ed system.
+**Figure 3:** The updated version of the Component Diagram for the Mister Ed system.
 
 
 ## Data Flow Model 
+#Level 0 DFD
 The Level 0 Data Flow Diagram (DFD) did not change in this milestone because the fundamental processes and data flows within the Mister Ed system remained consistent with the original design. At this level, the DFD represents the high-level functions—such as patient triage, user authentication, and database interactions—and the data exchange between the system and its external entities (e.g., patients, medical staff, and admins). Since this milestone focused on refining internal details and adding features without altering these core functions or introducing new external entities, the high-level structure of the system's interactions did not require modifications. This stability in the Level 0 DFD demonstrates that the initial design effectively captured the essential operations of the Mister Ed system.
 
-![Level0DFD drawio](https://github.com/user-attachments/assets/01360dc3-92fb-4d53-8004-496c1d096338)
-
+#Level 1 DFD
 The Level 1 Data Flow Diagram (DFD) did not change in this milestone because the primary internal processes, data flows, and data stores within the Mister Ed system remained aligned with the initial design. Level 1 DFD captures a more detailed breakdown of core processes—such as patient data handling, triage management, and access control—and the interactions between them. Although new functionality and improvements were implemented in this milestone, these enhancements were contained within existing processes without affecting the overall data flow structure. As a result, the core interactions and data pathways identified in the Level 1 DFD continued to accurately represent the system’s operation. This consistency confirms that the original Level 1 DFD effectively modeled the internal workings of the Mister Ed system at the necessary level of detail.
 
 ## Deployment Model - Luca
@@ -50,14 +47,14 @@ The deployment model diagram was updated for this iteration to reflect the a sim
 
 ![Deployment Model](https://github.com/SENG-350-2024-fall/Team7/blob/main/DeploymentDiagram.png)
 
-**Figure X:** The updated version of the Deployment Model for the Mr Ed system.
+**Figure 4:** The updated version of the Deployment Model for the Mr Ed system.
 
 ## Entity Relationship Model - Paisley
 The entity relationship model was updated for this iteration as during system implementation we discovered there were important class attributes that were required in the system code but not documented in the class model. These changes made to the class model required extra attributes to be stored in the database, affecting the ERD. The additional attributes added to Patient were PriorMedicalConditions, Allergies, and CurrentMedications. The additional attributes added to Triage were SymptomType, SymptomAffectedArea, and SymptomDuration, while the more general Symptoms attribute was removed. The updated diagram can be seen in Figure X.
 
 ![Updated Entity Relationship Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/ERD.png)
 
-**Figure X:** The updated version of the Entity Relationship Diagram for the Mr Ed system.
+**Figure 5:** The updated version of the Entity Relationship Diagram for the Mr Ed system.
 
 ## Sequence Model - Luca
 
