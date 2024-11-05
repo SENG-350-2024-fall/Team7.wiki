@@ -32,4 +32,5 @@ In order to monitor and address slowdowns we developed the monitoring of login t
 
 The monitor tactic was implemented by recording each user's login time and recalculating the average to determine the average login time for all users. Login time is measured between the user clicking the "Log in" button and the UI loading on the next page. This average is displayed to admin accounts to ensure they are able to check site status and slowdowns.
 
-## Retry (addresses question 5, above)
+## Retry 
+To account for flaky behavior, we implemented a retry mechanism within critical parts of the Mister Ed system, such as the triage results page. This tactic helps mitigate issues caused by transient errors, network instability, or temporary service unavailability. By automatically retrying failed operations a predefined number of times before alerting the user or system admin, we reduce the likelihood of service disruption due to intermittent failures. This approach not only enhances user experience by reducing the impact of momentary glitches but also ensures that essential functions, such as accessing patient information or updating waitlists, are consistently available. Additionally, setting exponential backoff on retries helps prevent system overload by spacing out attempts during high-demand periods.
