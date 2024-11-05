@@ -39,7 +39,7 @@ The Level 0 Data Flow Diagram (DFD) did not change in this milestone because the
 ## Level 1 DFD
 The Level 1 Data Flow Diagram (DFD) did not change in this milestone because the primary internal processes, data flows, and data stores within the Mister Ed system remained aligned with the initial design. Level 1 DFD captures a more detailed breakdown of core processes—such as patient data handling, triage management, and access control—and the interactions between them. Although new functionality and improvements were implemented in this milestone, these enhancements were contained within existing processes without affecting the overall data flow structure. As a result, the core interactions and data pathways identified in the Level 1 DFD continued to accurately represent the system’s operation. This consistency confirms that the original Level 1 DFD effectively modeled the internal workings of the Mister Ed system at the necessary level of detail.
 
-## Deployment Model - Luca
+## Deployment Model
 
 The deployment model diagram was updated for this iteration to reflect the a simpler approach due to time and budget constraints. These constraints required us to eliminate the Python business logic layer and database connection wrapper. Instead we modified our approach by going through the Appwrite service and using their API in order to execute database queries.  The update diagram can be seen below in figure X.
 
@@ -47,17 +47,17 @@ The deployment model diagram was updated for this iteration to reflect the a sim
 
 **Figure 4:** The updated version of the Deployment Model for the Mr Ed system.
 
-## Entity Relationship Model - Paisley
+## Entity Relationship Model
 The entity relationship model was updated for this iteration as during system implementation we discovered there were important class attributes that were required in the system code but not documented in the class model. These changes made to the class model required extra attributes to be stored in the database, affecting the ERD. The additional attributes added to Patient were PriorMedicalConditions, Allergies, and CurrentMedications. The additional attributes added to Triage were SymptomType, SymptomAffectedArea, and SymptomDuration, while the more general Symptoms attribute was removed. The updated diagram can be seen in Figure X.
 
 ![Updated Entity Relationship Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/ERD.png)
 
 **Figure 5:** The updated version of the Entity Relationship Diagram for the Mr Ed system.
 
-## Sequence Model - Luca
+## Sequence Model
 
 There was no changes made to the sequence models since they still properly reflect the intended system design.  There are inconsistencies with the code at this current milestone but that is due to the database not being fully implemented yet for all the sequences.  There may be later changes to these required once we code the transaction sequences between the system and the database.
 
-## State Machine Model - Tay
+## State Machine Model
 
 The state machine diagrams for the Mister Ed medical information system remained unchanged since the core functionality and interactions between different actors (patients, medical staff, administrators, the database, and call center staff) remained the same. No new requirements or changes in system behavior were introduced that would impact the existing states and transitions within each actor's workflow.
