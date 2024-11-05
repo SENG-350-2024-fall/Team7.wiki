@@ -8,7 +8,7 @@ We decided that the following aspect of our system, although desirable in an ide
 # UML Diagrams
 
 
-## Activity Model - Lachlan
+## Activity Model 
 The activity model for Milestone 2 remained unchanged because the core workflow and interactions between the system's actors and components stayed consistent with the initial design. The foundational processes—such as user authentication, triage assessment, database access, and the flow of patient and system information—continued to align with the project’s requirements and objectives. As a result, there was no need to modify the roles or responsibilities assigned to each component. Maintaining the same diagram reflects that our system’s architecture was well-planned and resilient enough to handle additional features or refinements without requiring structural changes to the overall interaction flow.
 
 ![swimlaneM2](https://github.com/user-attachments/assets/074fa3ef-2cb2-4e2d-890b-ecae9b597fbb)
