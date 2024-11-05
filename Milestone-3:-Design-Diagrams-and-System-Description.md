@@ -33,8 +33,6 @@ We modified the Call Centre Employee Collaboration model by removing the "Extern
 
 **Figure 3:** The updated version of the Component Diagram for the Mister Ed system.
 
-
-## Data Flow Model 
 ## Level 0 DFD
 The Level 0 Data Flow Diagram (DFD) did not change in this milestone because the fundamental processes and data flows within the Mister Ed system remained consistent with the original design. At this level, the DFD represents the high-level functions—such as patient triage, user authentication, and database interactions—and the data exchange between the system and its external entities (e.g., patients, medical staff, and admins). Since this milestone focused on refining internal details and adding features without altering these core functions or introducing new external entities, the high-level structure of the system's interactions did not require modifications. This stability in the Level 0 DFD demonstrates that the initial design effectively captured the essential operations of the Mister Ed system.
 
@@ -62,3 +60,4 @@ There was no changes made to the sequence models since they still properly refle
 
 ## State Machine Model - Tay
 
+The state machine diagrams for the Mister Ed medical information system remained unchanged since the core functionality and interactions between different actors (patients, medical staff, administrators, the database, and call center staff) remained the same. No new requirements or changes in system behavior were introduced that would impact the existing states and transitions within each actor's workflow.
