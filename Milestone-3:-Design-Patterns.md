@@ -21,7 +21,7 @@ In the context of our Mr Ed system, the Decorator Pattern has been used to exten
 ## Singleton Pattern
 The Singleton pattern is a design pattern that ensures a class has only one instance and provides a global access point. This is useful in scenarios where a single object is needed across an application, such as a database connection to prevent resource conflicts and manage shared data efficiently.
 
-The Mister Ed system uses the Singleton pattern for database implementation to ensure a single connection instance is shared across the application. This design prevents multiple connections from being created, conserving resources and reducing potential conflicts. By centralizing database access, Mister Ed handles data efficiently and reliably. This is crucial for real-time access to patient and waitlist information with a high website load.
+The Mister Ed system uses the Singleton pattern for database implementation to ensure a single connection instance is shared across the application. This design prevents multiple connections from being created, conserving resources and reducing potential conflicts. By centralizing database access, Mister Ed handles data efficiently and reliably. This is crucial for real-time access to patient and waitlist information with a high website load. This database connection is made in the [AuthContext.jsx](https://github.com/SENG-350-2024-fall/Team7/blob/main/mr_ed/src/utils/AuthContext.jsx) file and used across many other code files.
 
 
 ## State Pattern
