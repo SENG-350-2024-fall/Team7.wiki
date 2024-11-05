@@ -35,10 +35,10 @@ We modified the Call Centre Employee Collaboration model by removing the "Extern
 
 
 ## Data Flow Model 
-#Level 0 DFD
+## Level 0 DFD
 The Level 0 Data Flow Diagram (DFD) did not change in this milestone because the fundamental processes and data flows within the Mister Ed system remained consistent with the original design. At this level, the DFD represents the high-level functions—such as patient triage, user authentication, and database interactions—and the data exchange between the system and its external entities (e.g., patients, medical staff, and admins). Since this milestone focused on refining internal details and adding features without altering these core functions or introducing new external entities, the high-level structure of the system's interactions did not require modifications. This stability in the Level 0 DFD demonstrates that the initial design effectively captured the essential operations of the Mister Ed system.
 
-#Level 1 DFD
+## Level 1 DFD
 The Level 1 Data Flow Diagram (DFD) did not change in this milestone because the primary internal processes, data flows, and data stores within the Mister Ed system remained aligned with the initial design. Level 1 DFD captures a more detailed breakdown of core processes—such as patient data handling, triage management, and access control—and the interactions between them. Although new functionality and improvements were implemented in this milestone, these enhancements were contained within existing processes without affecting the overall data flow structure. As a result, the core interactions and data pathways identified in the Level 1 DFD continued to accurately represent the system’s operation. This consistency confirms that the original Level 1 DFD effectively modeled the internal workings of the Mister Ed system at the necessary level of detail.
 
 ## Deployment Model - Luca
