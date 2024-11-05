@@ -9,7 +9,9 @@ We decided that the following aspect of our system, although desirable in an ide
 
 
 ## Activity Model - Lachlan
+The activity model for Milestone 2 remained unchanged because the core workflow and interactions between the system's actors and components stayed consistent with the initial design. The foundational processes—such as user authentication, triage assessment, database access, and the flow of patient and system information—continued to align with the project’s requirements and objectives. As a result, there was no need to modify the roles or responsibilities assigned to each component. Maintaining the same diagram reflects that our system’s architecture was well-planned and resilient enough to handle additional features or refinements without requiring structural changes to the overall interaction flow.
 
+![swimlaneM2](https://github.com/user-attachments/assets/074fa3ef-2cb2-4e2d-890b-ecae9b597fbb)
 
 ## Class Model
 The class model was updated for this iteration as during system implementation we discovered there were important class attributes that were required in the system code but not documented in the class model. The changes required where additional attributes in the Patient and Triage classes. We realized that the Mister Ed system and Medical Staff would require more information about patients than what was provided currently to make accurate assesments on whether the patient should go to the hospital. The additional attributes added to Patient were PriorMedicalConditions, Allergies, and CurrentMedications. The additional attributes added to Triage were SymptomType, SymptomAffectedArea, and SymptomDuration, while the more general Symptoms attribute was removed. The updated diagram can be seen in Figure X.
