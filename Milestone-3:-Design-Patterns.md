@@ -20,6 +20,8 @@ In the context of our Mr Ed system, the Decorator Pattern has been used to exten
 
 ## Singleton Pattern
 
+The Mister Ed system uses the Singleton pattern for database implementation to ensure a single connection instance is shared across the application. This design prevents multiple connections from being created, conserving resources and reducing potential conflicts. By centralizing database access in this way, Mister Ed handles data efficiently and reliably. This is crucial for real-time access to patient and waitlist information with a high website load.
+
 
 ## State Pattern
 The State Pattern is a behavioural design pattern that allows an object to act similarly to a finite state machine: the object changes its behaviour according to internal state changes. This pattern involves a set of state classes that each implement a state interface and override each of the methods according to the desired behaviour of the particular state. Crucially, every class has its own method override that changes the current state, and each state is accessible from at least one other state. This improves the maintainability of the code by facilitating the addition of (possibly many) new states. 
