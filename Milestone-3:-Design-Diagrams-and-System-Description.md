@@ -53,6 +53,7 @@ The entity relationship model was updated for this iteration as during system im
 
 ## Sequence Model - Luca
 
+There was no changes made to the sequence models since they still properly reflect the intended system design.  There are inconsistencies with the code at this current milestone but that is due to the database not being fully implemented yet for all the sequences.  There may be later changes to these required once we code the transaction sequences between the system and the database.
 
 ## State Machine Model - Tay
 
