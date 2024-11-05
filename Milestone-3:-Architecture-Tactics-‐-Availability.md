@@ -18,7 +18,8 @@ To help address unexpected user behaviour when using the "Find Nearest Emergency
 The unexpected behaviour handled is when the patient doesn't allow the system to access their current location from their browser. In the previous design this would result in the patient not being able to the "Find Nearest Emergency Department" functionality.  We decided to handle this by adding the option for the patient to type in their current location.  We then implemented a try/except block to attempt getting a patient's current location from the browser, and if that fails then it notifies them that they must type in their location.
 
 
-## Heartbeat (addresses question 2, above)
+## Heartbeat
+We are implementing a heartbeat mechanism for the database connection within the Mister Ed system to enhance reliability and ensure continuous access to patient and waitlist data. This feature will involve periodic "heartbeat" signals from the application layer to the database, confirming that the connection is active and functioning. In the event of a missed heartbeat, indicating a possible connection issue, the system will automatically trigger an alert or switch to a backup database if available. This proactive measure will reduce downtime, minimize disruptions in data availability, and maintain the seamless flow of information essential to Mister Ed’s patient triaging and waitlist services.
 
 
 ## Redundant Spare
