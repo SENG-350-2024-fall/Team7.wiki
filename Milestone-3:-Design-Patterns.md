@@ -29,4 +29,4 @@ We implemented this pattern in the context of Medical Staff having different "st
 It should be noted that the current implementation does not include a state interface, as interfaces are not usable in JSX. The solution is to modify this file to be TSX, but we have left that to a future milestone.
 
 ## Template Pattern
-
+The Template Pattern was applied to your code to create a flexible, reusable structure for the triage survey process. By implementing a base TriageSurvey component, we established a general template for gathering and displaying patient symptoms and triage information. This base component includes common functionality, like form handling and submission logic, while allowing specific surveys (e.g., VirtualTriageSurvey) to define custom questions and configurations. This approach enables the Mister Ed system to easily accommodate different types of surveys with unique requirements while maintaining a consistent structure, improving code maintainability and scalability.
