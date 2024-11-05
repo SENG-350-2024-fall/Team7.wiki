@@ -38,6 +38,11 @@ We modified the Call Centre Employee Collaboration model by removing the "Extern
 
 ## Deployment Model - Luca
 
+The deployment model diagram was updated for this iteration to reflect the a simpler approach due to time and budget constraints. These constraints required us to eliminate the Python business logic layer and database connection wrapper. Instead we modified our approach by going through the Appwrite service and using their API in order to execute database queries.  The update diagram can be seen below in figure X.
+
+![Deployment Model](https://github.com/SENG-350-2024-fall/Team7/blob/main/DeploymentDiagram.png)
+
+**Figure X:** The updated version of the Deployment Model for the Mr Ed system.
 
 ## Entity Relationship Model - Paisley
 The entity relationship model was updated for this iteration as during system implementation we discovered there were important class attributes that were required in the system code but not documented in the class model. These changes made to the class model required extra attributes to be stored in the database, affecting the ERD. The additional attributes added to Patient were PriorMedicalConditions, Allergies, and CurrentMedications. The additional attributes added to Triage were SymptomType, SymptomAffectedArea, and SymptomDuration, while the more general Symptoms attribute was removed. The updated diagram can be seen in Figure X.
