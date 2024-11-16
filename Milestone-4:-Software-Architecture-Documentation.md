@@ -89,6 +89,18 @@ This section describes the requirements (original or derived) addressed by the s
 ### 3.1. Module View - Tay and Lachlan
 
 ### 3.2. C&C View - Tristan
+#### Primary Presentation
+![Component Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/ComponentDiagram.png)
+![Patient Collaboration Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/CollaborationDiagrams/PatientCollabDiagram.png)
+![Med Staff Collaboration Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/CollaborationDiagrams/MedStaffCollabDiagram.png)
+![AdminCollaboration Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/CollaborationDiagrams/AdminCollabDiagram.png)
+![Call Centre Employee Collaboration Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/CollaborationDiagrams/CallCentreCollabDiagram.png)
+
+#### Element Catalog
+#### Context Diagram
+#### Variability Guide
+#### Rationale
+#### Related Views
 
 ### 3.3. Allocation View - Luca
 
