@@ -88,8 +88,91 @@ The purpose of Mister Ed is to optimize the use of healthcare resources and impr
 By connecting patients, medical staff, and emergency departments, Mister Ed creates a more efficient emergency department environment. It improves the overall patient experience, optimizes the use of medical resources, and reduces the administrative load on medical staff, enhancing the efficiency and effectiveness of emergency healthcare delivery.
 
 
-#### 2.1.2 Driving Requirements - To be completed
-This section lists the functional requirements quality attributes and design constraints.
+#### 2.1.2 Driving Requirements
+
+This section outlines the fundamental requirements for the Mister Ed system, encompassing functional requirements, quality attributes, and design constraints.
+
+**Functional Requirements**
+
+FR-1.  **User Authentication and Authorization**:
+
+*   FR-1.1: The system must authenticate users based on their credentials.
+*   FR-1.2: The system must authorize users to access features according to their roles (patients, medical staff, call center staff, admin).
+
+FR-2.  **Virtual Triage**:
+
+*   FR-2.1: The system must allow patients to input their symptoms and receive automated recommendations for treatment.
+*   FR-2.2: The system must enable medical staff to manually review patient medical history and systems and provide recommendations for complex cases.
+*   FR-2.3: The system must allow medical staff to view the triage queue.
+
+FR-3.  **Waitlist Management**:
+
+*   FR-3.1: The system must allow patients to join ED waitlists remotely.
+*   FR-3.2: The system must enable call center staff to monitor and manage ED waitlists.
+
+FR-4.  **Real-Time ED Information**:
+
+*   FR-4.1: The system must provide real-time information on ED capacity and wait times.
+*   FR-4.2: The system must update information based on the assessed severity of patient conditions.
+*   FR-4.3: Patients and call centre staff must be able to view ED information.
+
+FR-5.  **Patient Registration**:
+
+*   FR-5.1: The system must allow patients to create accounts with their legal personal information and health number.
+
+FR-6.  **User Management**:
+
+*   FR-6.1: The system must allow admin users to create, view, and modify user accounts.
+*   FR-6.2: The system must allow admins to change any user's access level.
+*   FR-6.3: The system must manage different user types, including patients, medical staff, call center staff, and admins.
+
+FR-7.  **Data Storage:**
+
+*   FR-7.1: The system must securely store user account information.
+*   FR-7.2: The system must store patient health information, symptom information, and recommendations.
+*   FR-7.3: The system must calculate and store ED wait times and capacities.
+
+**Quality Attributes**
+
+QA-1.  **Usability**:
+
+*   QA-1.1: The system must provide an intuitive user interface for all user types.
+*   QA-1.2: The system must offer clear and concise instructions for patients to input symptoms and navigate waitlist features.
+
+QA-2.  **Reliability**:
+
+*   QA-2.1: The system must ensure high availability and minimal downtime to maintain continuous operation.
+*   QA-2.2: The system must accurately update and display real-time ED information without delays.
+
+QA-3.  **Scalability**:
+
+*   QA-3.1: The system must handle increasing numbers of users and ED data without performance degradation.
+
+QA-4.  **Security**:
+
+*   QA-4.1: The system must ensure secure handling and storage of patient data, adhering to healthcare data privacy regulations.
+*   QA-4.2: The system must implement robust authentication and authorization mechanisms to prevent unauthorized access.
+
+QA-5.  **Performance**:
+
+*   QA-5.1: The system must provide fast response times for user interactions, including symptom input, waitlist updates, and real-time information retrieval.
+*   QA-5.2: The system must efficiently process and update ED capacity and wait times.
+
+**Design Constraints**
+
+DC-1.  **Regulatory Compliance**:
+
+*   DC-1.1: The system must comply with healthcare data privacy laws and regulations including PIPEDA.
+*   DC-1.2: The system must adhere to standards for medical information systems and patient data management.
+
+DC-2.  **Technology Stack**:
+
+*   DC-2.1: The system must be designed to be compatible with standard web browsers and mobile devices.
+
+DC-3.  **Budget and Resources**:
+
+*   DC-3.1: The system development must adhere to budgetary constraints, ensuring cost-effective use of resources.
+*   DC-3.2: The system must be maintainable with available technical expertise and support.
 
 ### 2.2. Solution Background
 
