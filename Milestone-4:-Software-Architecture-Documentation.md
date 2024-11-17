@@ -66,8 +66,27 @@ This SAD is organized into the following sections:
 
 ### 2.1 Problem background
 
-#### 2.1.1 System Overview - To be completed
-This section describes the general function and purpose of the system or subsystem whose architecture is described in this SAD.
+#### 2.1.1 System Overview
+The Mister Ed system is an information system designed to facilitate online triage and waitlists to enhance the efficiency and effectiveness of emergency departments (EDs). Its primary purpose is to alleviate the load in waiting rooms and result in less stress for patients and ED staff.
+
+<b>General Function</b>
+
+Mister Ed facilitates the interaction of 4 different user types to offer a virtual ED triage and waitlist system. 
+
+Patients are able to explain their symptoms and receive a recommendation for their next steps in treatment. The system autonomously provides recommendations for common and easily diagnosable symptoms, suggesting actions such as visiting a clinic, administering self-care, or visiting the ED. Patients are also able to join waitlists for EDs so that they can wait from the comfort of their homes and be notified when they can be seen by a doctor. 
+
+Medical Staff are able to use the system to review patients' medical history and symptom information to provide a manual recommendation when the symptoms are too complex or ambiguous for the system to provide an automatic recommendation.
+
+Call centre staff are also able to use the Mister Ed system to monitor ED waitlists to inform patients when they can be seen by a doctor. Call centre staff also have the ability to manage waitlists to ensure no patient is waiting for longer than they should be.
+
+Admin users are able to manage the system and its users. They have the ability to view and modify existing user accounts including their account type. Additionally, admins are able to create new user accounts.
+
+<b>Purpose</b>
+
+The purpose of Mister Ed is to optimize the use of healthcare resources and improve patient flow within emergency departments. By providing real-time information about local EDs, including capacity percentages and expected wait times based on the severity of a patient's condition, the system allows patients to make informed decisions. Patients can choose which ED to visit based on current load and wait times, and allow them to join a waitlist from the comfort of their home. This reduces the time spent in crowded waiting rooms and enhances the patient experience. Call center staff can use this information to instruct patients on the optimal time to proceed to the ED, ensuring a more evenly distributed patient load across neighbouring locations and fewer people just sitting in an ED waiting room. The virtual triage ensures that patients receive timely and accurate guidance, helping them make informed decisions about their healthcare. As a result, unnecessary ED visits are reduced, which alleviates the burden on emergency departments.
+
+By connecting patients, medical staff, and emergency departments, Mister Ed creates a more efficient emergency department environment. It improves the overall patient experience, optimizes the use of medical resources, and reduces the administrative load on medical staff, enhancing the efficiency and effectiveness of emergency healthcare delivery.
+
 
 #### 2.1.2 Driving Requirements - To be completed
 This section lists the functional requirements quality attributes and design constraints.
@@ -77,7 +96,7 @@ This section lists the functional requirements quality attributes and design con
 #### 2.2.1. Architectural Approaches - To be completed
 This section provides a rationale for the major design decisions embodied by the software architecture. It describes any design approaches applied to the software architecture, including the use of architectural styles or design patterns, when the scope of those approaches transcends any single architectural view. The section also provides a rationale for the selection of those approaches. It also describes any significant alternatives that were seriously considered and why they were ultimately rejected. The section describes any relevant COTS issues, including any associated trade studies.
 
-#### 2.2.2. Analysis Results - To be completed
+#### 2.2.2. Analysis Results - To be completed after in class analysis
 This section describes the results of any quantitative or qualitative analyses that have been performed that provide evidence that the software architecture is fit for purpose. If an Architecture Tradeoff Analysis Method evaluation has been performed, it is included in the analysis sections of its final report. This section refers to the results of any other relevant trade studies, quantitative modeling, or other analysis results.
 
 #### 2.2.3. Mapping Requirements to Attributes - To be completed
