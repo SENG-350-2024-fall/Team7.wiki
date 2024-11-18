@@ -235,7 +235,7 @@ Virtual Triage Component]                   | [The Virtual Triage page allows pe
 |----------------------|-------------|
 | Login Screen         | Provides fields for username and password input in order to authenticate users and determine their user type. After authentication, the user is then routed to their appropriate user type's UI. |
 | User Interfaces (UI) | Series of screens that respective user types use to carry out tasks. Allows users to navigate between screens and view or interact with data fetched from the database. |
-| Virtual Triage       | Takes in and evaluates user input to provide an automated recommendation to patient users. Contains logic used to generate an appropriate recommendation. |
+| Virtual Triage       | Takes in and evaluates user input to provide an automated recommendation to patient users. Contains logic used to generate an appropriate recommendation. Can also be used by medical staff to provide manual recommendations. |
 | ED Waitlist          | An internal queue used to track waitlist data from an external emergency department. Patients enter this queue, and it is then viewed by call center staff to determine when a patient should be notified to go to the ED. |
 | Phone Service        | The phone service with which call center staff interact in order to send and receive calls from patients. |
 | External ED          | The emergency departments that, ideally, the system would interact with to acquire patient load data in real time. This is out of scope for the current implementation, and we have instead used mock load data for each ED. |
@@ -248,7 +248,7 @@ Virtual Triage Component]                   | [The Virtual Triage page allows pe
 #### Rationale
 **Separation of UIs:** To improve usability and security, a user account is associated with a user type, which is acquired during login authentication; this follows the principle of least privilege, making the system less confusing for new users, and more secure from attacks.
 
-#### Related Views
+**Recommendation Consistency:** If the system fails to generate an automated recommendation, the patient user has the option to prompt the system to retry, and to ask for a manual review from a medical staff member. This helps ensure that each patient is given an appropriate recommendation. 
 
 ### 3.3. Allocation View - Luca
 
