@@ -182,8 +182,30 @@ This section provides a rationale for the major design decisions embodied by the
 #### 2.2.2. Analysis Results - To be completed after in class analysis
 This section describes the results of any quantitative or qualitative analyses that have been performed that provide evidence that the software architecture is fit for purpose. If an Architecture Tradeoff Analysis Method evaluation has been performed, it is included in the analysis sections of its final report. This section refers to the results of any other relevant trade studies, quantitative modeling, or other analysis results.
 
-#### 2.2.3. Mapping Requirements to Attributes - To be completed
+#### 2.2.3. Mapping Requirements to Attributes - To be completed - Luca
 This section describes the requirements (original or derived) addressed by the software architecture, with a short statement about where in the architecture each requirement is addressed.
+
+| **Requirement ID** | **Requirement Description**                                                                                 | **Architecture Component**                  | **Explanation**                                                                                               |
+|---------------------|-------------------------------------------------------------------------------------------------------------|---------------------------------------------|---------------------------------------------------------------------------------------------------------------|
+| FR-1.1             | The system must authenticate users based on their credentials.                                              | []                   | []                                                        |
+| FR-1.2             | The system must authorize users to access features according to their roles.                                | []                 | []                    |
+| FR-2.1             | The system must allow patients to input their symptoms and receive automated recommendations for treatment.  | [Triage 
+Virtual Triage Component]                   | [The Virtual Triage page allows people to enter their symptoms and receive a recommendation whether they should go into an ED or not.]             |
+| FR-2.2             | The system must enable medical staff to manually review patient medical history and symptoms.               | [Triage Review Page]                 | [Displays patient history and virtual triage symptom data for manual evaluation.]                                           |
+| FR-2.3             | The system must allow medical staff to view the triage queue.                                               | [Triage Queue List]                      | [Displays a list of patients in the triage review queue, sorted by wait time.]                                       |
+| FR-3.1             | The system must allow patients to join ED waitlists remotely.                                               | []                     | []           |
+| FR-3.2             | The system must enable call center staff to monitor and manage ED waitlists.                                | []            | []                                         |
+| FR-4.1             | The system must provide real-time information on ED capacity and wait times.                                | []                | []                                            |
+| FR-4.2             | The system must update information based on the assessed severity of patient conditions.                    | []                 | []                         |
+| FR-4.3             | Patients and call centre staff must be able to view ED information.                                         | []                           | []                                              |
+| FR-5.1             | The system must allow patients to create accounts with their legal personal information and health number.  | []           | []                                          |
+| FR-6.1             | The system must allow admin users to create, view, and modify user accounts.                                | []                    | []                                    |
+| FR-6.2             | The system must allow admins to change any user's access level.                                             | []                 | []                                               |
+| FR-6.3             | The system must manage different user types, including patients, medical staff, call center staff, and admins. | []                     | []                                  |
+| FR-7.1             | The system must securely store user account information.                                                    | [Database Security Measures]                 | [Encrypts and securely stores user credentials and account data.]                                            |
+| FR-7.2             | The system must store patient health information, symptom information, and recommendations.                 | [Patient Records Table in Database]                 | [Stores and organizes patient-related data with appropriate security measures.]                              |
+| FR-7.3             | The system must calculate and store ED wait times and capacities.                                           | [Wait Time Calculator and Database]  | [Calculates and maintains up-to-date records of ED wait times and capacities in the database.]                               |
+
 
 <a name="views"></a>
 ## 3. Views
