@@ -6,4 +6,4 @@ The deployment diagram in Figure 1 illustrates the physical architecture of the 
 
 **Figure 1:** A deployment diagram showing the software and hardware design of the system.
 
-As can be seen the user will connect to the React Application by visiting our website. Then the React application will communicate with the system database through the Cloudwrite service and API.
+As can be seen the user will connect to the React Application by visiting our website. Then the React application will communicate with the system database through the Appwrite service and API.
