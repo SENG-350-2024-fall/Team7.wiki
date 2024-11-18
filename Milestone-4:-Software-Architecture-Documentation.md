@@ -192,16 +192,40 @@ This section describes the requirements (original or derived) addressed by the s
 
 ### 3.2. C&C View - Tristan
 #### Primary Presentation
-![Component Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/ComponentDiagram.png)
-![Patient Collaboration Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/CollaborationDiagrams/PatientCollabDiagram.png)
-![Med Staff Collaboration Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/CollaborationDiagrams/MedStaffCollabDiagram.png)
-![AdminCollaboration Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/CollaborationDiagrams/AdminCollabDiagram.png)
-![Call Centre Employee Collaboration Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/CollaborationDiagrams/CallCentreCollabDiagram.png)
+
+![Component Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/ComponentDiagram.png) <br>
+**Figure X:** A Component Diagram that outlines a top-level view of the Mister Ed system.
+
+![Patient Collaboration Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/CollaborationDiagrams/PatientCollabDiagram.png) <br>
+**Figure X:** A Collaboration Diagram describing how system objects interact within tasks performed by the Patient actor.
+
+![Med Staff Collaboration Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/CollaborationDiagrams/MedStaffCollabDiagram.png) <br>
+**Figure X:** A Collaboration Diagram describing how system objects interact within tasks performed by the Medical Staff actor.
+
+![AdminCollaboration Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/CollaborationDiagrams/AdminCollabDiagram.png) <br>
+**Figure X:** A Collaboration Diagram describing how system objects interact within tasks performed by the Admin actor.
+
+![Call Centre Employee Collaboration Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/CollaborationDiagrams/CallCentreCollabDiagram.png) <br>
+**Figure X:** A Collaboration Diagram describing how system objects interact within tasks performed by the Call Center Employee actor.
 
 #### Element Catalog
-#### Context Diagram
+| Element Name         | Description |
+|----------------------|-------------|
+| Login Screen         | Provides fields for username and password input in order to authenticate users and determine their user type. After authentication, the user is then routed to their appropriate user type's UI. |
+| User Interfaces (UI) | Series of screens that respective user types use to carry out tasks. Allows users to navigate between screens and view or interact with data fetched from the database. |
+| Virtual Triage       | Takes in and evaluates user input to provide an automated recommendation to patient users. Contains logic used to generate an appropriate recommendation. |
+| ED Waitlist          | An internal queue used to track waitlist data from an external emergency department. Patients enter this queue, and it is then viewed by call center staff to determine when a patient should be notified to go to the ED. |
+| Phone Service        | The phone service with which call center staff interact in order to send and receive calls from patients. |
+| External ED          | The emergency departments that, ideally, the system would interact with to acquire patient load data in real time. This is out of scope for the current implementation, and we have instead used mock load data for each ED. |
+| Call Centre Queue    | An internal queue used to track patients who are waiting to speak with a call center staff member. Used by call center staff to determine which patient to answer first. |
+| User Account         | An account associated with a particular user in the system database. Stores information used to authenticate logins, as well as user type, contact information, and patient medical information, if applicable. |
+
 #### Variability Guide
+**Blacklist ED:** The system allows for particular EDs to be blacklisted in the event of a closure or other event that inhibits their availability. This will prevent the system from fetching load data from this ED, and instead label it as "unavailable".
+
 #### Rationale
+**Separation of UIs:** To improve usability and security, a user account is associated with a user type, which is acquired during login authentication; this follows the principle of least privilege, making the system less confusing for new users, and more secure from attacks.
+
 #### Related Views
 
 ### 3.3. Allocation View - Luca
