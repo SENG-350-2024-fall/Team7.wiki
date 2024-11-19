@@ -360,6 +360,12 @@ The Mister Ed system is composed of several interconnected modules, each respons
 4. **Admin Module** connects with the **Authentication Module** and **System Database** for managing user profiles and access rights.
 5. **Call Center Module** collaborates with the **Queue Management Module** and **System Database** for real-time updates.
 
+![image](https://github.com/user-attachments/assets/ad7d21bb-673c-489b-b4e0-4c610a37f693)
+**Figure X:** A Package Diagram displays a high level view of the modules and relationships of the Mister Ed system.
+
+![image](https://github.com/user-attachments/assets/a4203d77-322a-4757-ae2a-9f3440a4511c)
+**Figure X:** A Class Diagram displaying the core classes and their attributes.
+
 
 ### 3.2. C&C View - Tristan
 #### Primary Presentation
