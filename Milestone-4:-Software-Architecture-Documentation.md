@@ -176,7 +176,7 @@ DC-3.  **Budget and Resources**:
 
 ### 2.2. Solution Background
 
-#### 2.2.1. Architectural Approaches - Lachlan Completed
+#### 2.2.1. Architectural Approaches
 
 The architecture of the Mister Ed system is designed to balance scalability, usability, and security to address the system's core functional requirements and quality attributes. The architectural approaches adopted are as follows:
 
@@ -230,7 +230,7 @@ These architectural approaches collectively address the system's functional and 
 #### 2.2.2. Analysis Results - To be completed after in class analysis
 This section describes the results of any quantitative or qualitative analyses that have been performed that provide evidence that the software architecture is fit for purpose. If an Architecture Tradeoff Analysis Method evaluation has been performed, it is included in the analysis sections of its final report. This section refers to the results of any other relevant trade studies, quantitative modeling, or other analysis results.
 
-#### 2.2.3. Mapping Requirements to Attributes - To be completed - Luca
+#### 2.2.3. Mapping Requirements to Attributes
 This section describes the requirements (original or derived) addressed by the software architecture, with a short statement about where in the architecture each requirement is addressed.
 
 | **Requirement ID** | **Requirement Description**                                                                                    | **Architecture Component**        | **Explanation**                                                                                                                                |
@@ -256,7 +256,7 @@ This section describes the requirements (original or derived) addressed by the s
 <a name="views"></a>
 ## 3. Views
 
-### 3.1. Module View - Tay and Lachlan
+### 3.1. Module View
 
 The Mister Ed system is composed of several interconnected modules, each responsible for specific functionalities. These modules work together to provide a seamless experience for patients, medical staff, admins, and call center employees while maintaining system security and efficiency.
 
@@ -359,29 +359,29 @@ The Mister Ed system is composed of several interconnected modules, each respons
 5. **Call Center Module** collaborates with the **Queue Management Module** and **System Database** for real-time updates.
 
 ![image](https://github.com/user-attachments/assets/ad7d21bb-673c-489b-b4e0-4c610a37f693)
-**Figure X:** A Package Diagram displays a high level view of the modules and relationships of the Mister Ed system.
+**Figure 1:** A Package Diagram displays a high level view of the modules and relationships of the Mister Ed system.
 
 ![image](https://github.com/user-attachments/assets/a4203d77-322a-4757-ae2a-9f3440a4511c)
-**Figure X:** A Class Diagram displaying the core classes and their attributes.
+**Figure 2:** A Class Diagram displaying the core classes and their attributes.
 
 
-### 3.2. C&C View - Tristan
+### 3.2. C&C View
 #### Primary Presentation
 
 ![Component Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/ComponentDiagram.png) <br>
-**Figure X:** A Component Diagram that outlines a top-level view of the Mister Ed system.
+**Figure 3:** A Component Diagram that outlines a top-level view of the Mister Ed system.
 
 ![Patient Collaboration Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/CollaborationDiagrams/PatientCollabDiagram.png) <br>
-**Figure X:** A Collaboration Diagram describing how system objects interact within tasks performed by the Patient actor.
+**Figure 4:** A Collaboration Diagram describing how system objects interact within tasks performed by the Patient actor.
 
 ![Med Staff Collaboration Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/CollaborationDiagrams/MedStaffCollabDiagram.png) <br>
-**Figure X:** A Collaboration Diagram describing how system objects interact within tasks performed by the Medical Staff actor.
+**Figure 5:** A Collaboration Diagram describing how system objects interact within tasks performed by the Medical Staff actor.
 
 ![AdminCollaboration Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/CollaborationDiagrams/AdminCollabDiagram.png) <br>
-**Figure X:** A Collaboration Diagram describing how system objects interact within tasks performed by the Admin actor.
+**Figure 6:** A Collaboration Diagram describing how system objects interact within tasks performed by the Admin actor.
 
 ![Call Centre Employee Collaboration Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/CollaborationDiagrams/CallCentreCollabDiagram.png) <br>
-**Figure X:** A Collaboration Diagram describing how system objects interact within tasks performed by the Call Center Employee actor.
+**Figure 7:** A Collaboration Diagram describing how system objects interact within tasks performed by the Call Center Employee actor.
 
 #### Element Catalog
 | Element Name         | Description |
@@ -408,7 +408,7 @@ The Mister Ed system is composed of several interconnected modules, each respons
 #### Primary Presentation
 
 ![Component Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/DeploymentDiagram.png) <br>
-**Figure X:** A Deployment Diagram that shows the software and hardware deployment of the  Mister Ed system.
+**Figure 8:** A Deployment Diagram that shows the software and hardware deployment of the  Mister Ed system.
 
 #### Element Catalog
 | Element Name      | Description                                                                                                      |
@@ -428,8 +428,5 @@ The Mister Ed system is composed of several interconnected modules, each respons
 **Phone Service as an API:** chose to use a Telephony API so that the caller employee's wouldn't have to switch between using the phone and the computer. 
 Instead they can just click the "Call" button on the page in order to call the patient.
 
-
-### 3.4. Mapping Between Views - probably omit
-
 <a name="references-and-glossary"></a>
-## 4. References and Glossary - include if needed
+## 4. References and Glossary
