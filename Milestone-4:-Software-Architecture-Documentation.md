@@ -403,7 +403,31 @@ The Mister Ed system is composed of several interconnected modules, each respons
 
 **Recommendation Consistency:** If the system fails to generate an automated recommendation, the patient user has the option to prompt the system to retry, and to ask for a manual review from a medical staff member. This helps ensure that each patient is given an appropriate recommendation. 
 
-### 3.3. Allocation View - Luca
+### 3.2. Allocation View
+
+#### Primary Presentation
+
+![Component Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/DeploymentDiagram.png) <br>
+**Figure X:** A Deployment Diagram that shows the software and hardware deployment of the  Mister Ed system.
+
+#### Element Catalog
+| Element Name      | Description                                                                                                      |
+|-------------------|------------------------------------------------------------------------------------------------------------------|
+| React Application | Application that users connect to in order to use our application.                                               |
+| Appwrite API      | API that allows the application to make calls to the database server in order to retrieve, update, or create data. |
+| SQL Database      | SQL database hosted on Cloudwrite that stores the system's information.                                          |
+| Phone Service     | Telephony API that allows employee's to call patients through the application.                                   |
+| External ED       | Some connection to External EDs systems that allows us information on current wait time.                         |
+
+#### Variability Guide
+**Database Transition:** The database service may change depending on pricing and system needs.
+
+**Database Standby:**  There will be a standby database in case the primary database goes down or the load exceeds that which the primary database can handle.
+
+#### Rationale
+**Phone Service as an API:** chose to use a Telephony API so that the caller employee's wouldn't have to switch between using the phone and the computer. 
+Instead they can just click the "Call" button on the page in order to call the patient.
+
 
 ### 3.4. Mapping Between Views - probably omit
 
