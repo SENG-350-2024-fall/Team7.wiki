@@ -183,7 +183,6 @@ The architecture of the Mister Ed system is designed to balance scalability, usa
 
 1. Layered Architecture
 The system follows a layered architecture, separating concerns into distinct layers to ensure modularity, maintainability, and ease of development:
-
 Presentation Layer: Includes user interfaces for patients, medical staff, admins, and call center employees. Each user type accesses tailored UIs to interact with the system based on their role.
 Application Layer: Contains business logic components, such as virtual triage, waitlist management, and user account management, ensuring that functionality is encapsulated.
 Data Layer: Manages data storage and retrieval operations, handling sensitive patient information and real-time ED waitlist data in a secure and efficient manner.
@@ -191,21 +190,18 @@ This approach ensures clear separation of concerns, making the system extensible
 
 2. Role-Based Access Control (RBAC)
 The system implements role-based access control to ensure secure interactions:
-
 Each user role (patient, medical staff, admin, call center) has specific permissions.
 Authentication and authorization mechanisms ensure users only access functionalities appropriate to their role.
 This approach minimizes the risk of unauthorized access, ensuring data privacy and compliance with healthcare regulations such as PIPEDA.
 
 3. Event-Driven Architecture for Real-Time Updates
 To provide real-time ED information and notifications:
-
 The system uses an event-driven architecture where changes in ED capacity or wait times trigger updates.
 Notifications are sent to relevant users (patients or call center staff) based on these changes.
 This ensures timely and efficient data propagation, improving decision-making and patient flow.
 
 4. Microservices for Scalability
 The system employs a microservices-based approach for critical components, including:
-
 Virtual triage
 ED waitlist management
 User account management
@@ -213,7 +209,6 @@ Each service operates independently, allowing for horizontal scaling and fault i
 
 5. Secure Data Management
 To meet security and privacy requirements:
-
 Data Encryption: All sensitive data, such as patient health records and personal details, is encrypted at rest and in transit.
 Secure APIs: Communication between components and external systems uses secure APIs with authentication mechanisms.
 Audit Logging: All system interactions are logged to ensure traceability and compliance with healthcare regulations.
@@ -221,14 +216,12 @@ This approach ensures compliance with privacy standards and enhances trust among
 
 6. Fault Tolerance and High Availability
 The system uses:
-
 Redundant database instances to ensure no single point of failure.
 Failover mechanisms for critical services like virtual triage and ED waitlist management to ensure system availability during outages.
 This approach minimizes downtime and ensures reliability.
 
 7. Modular Design with Plug-and-Play Components
 To future-proof the system:
-
 Components such as virtual triage and waitlist management are designed as independent modules.
 New features or integrations (e.g., integration with real ED systems) can be added without significant changes to the existing architecture.
 This approach ensures flexibility for evolving user needs and technological advancements.
