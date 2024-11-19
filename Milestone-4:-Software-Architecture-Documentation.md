@@ -261,6 +261,107 @@ Virtual Triage Component]                   | [The Virtual Triage page allows pe
 
 ### 3.1. Module View - Tay and Lachlan
 
+The Mister Ed system is composed of several interconnected modules, each responsible for specific functionalities. These modules work together to provide a seamless experience for patients, medical staff, admins, and call center employees while maintaining system security and efficiency.
+
+#### 3.1.1. Authentication Module
+- **Responsibilities**:
+  - User registration.
+  - Secure login/logout functionality.
+  - Password reset.
+- **Dependencies**:
+  - User Database: Stores user credentials securely.
+  - Encryption Library: Provides secure password storage and validation.
+
+---
+
+#### 3.1.2. Patient Interaction Module
+- **Responsibilities**:
+  - Symptom input for virtual triage.
+  - Viewing ED load and treatment recommendations.
+  - Joining ED queues and receiving notifications for updates.
+- **Dependencies**:
+  - Recommendation Engine: Provides treatment suggestions.
+  - Queue Management Module: Manages ED queue placements and updates.
+  - System Database: Stores patient data and medical information.
+
+---
+
+#### 3.1.3. Medical Staff Module
+- **Responsibilities**:
+  - Reviewing patient symptoms.
+  - Accessing patient medical history.
+  - Making treatment recommendations.
+  - Managing and prioritizing triage queues.
+- **Dependencies**:
+  - System Database: Provides patient data and queue information.
+  - Patient Interaction Module: Facilitates symptom and recommendation interactions.
+
+---
+
+#### 3.1.4. Admin Module
+- **Responsibilities**:
+  - Creating, viewing, and modifying user profiles.
+  - Managing user access rights.
+  - Logging and auditing profile modifications.
+- **Dependencies**:
+  - Authentication Module: Ensures secure access control.
+  - System Database: Stores user profiles and access data.
+
+---
+
+#### 3.1.5. System Database Module
+- **Responsibilities**:
+  - Storing sensitive information, including:
+    - Patient data.
+    - Questionnaire responses.
+    - Treatment recommendations.
+    - ED statistics (capacity, wait times).
+  - Integrating with external systems for medical history.
+- **Dependencies**:
+  - Encryption Library: Ensures data security and compliance with regulations.
+  - External APIs: Facilitates access to additional patient records.
+
+---
+
+#### 3.1.6. Recommendation Engine
+- **Responsibilities**:
+  - Analyzing symptoms to provide automated recommendations.
+  - Assisting medical staff in decision-making.
+- **Dependencies**:
+  - System Database: Accesses patient data and previous recommendations.
+  - Patient Interaction Module: Delivers recommendations to patients.
+
+---
+
+#### 3.1.7. Queue Management Module
+- **Responsibilities**:
+  - Manage ED queues and update them in real-time.
+  - Calculating wait times and capacity percentages for EDs.
+- **Dependencies**:
+  - System Database: Stores and retrieves ED queue data.
+  - Patient Interaction Module: Notifies patients about queue status.
+
+---
+
+#### 3.1.8. Call Center Module
+- **Responsibilities**:
+  - View patient queues and manage their status.
+  - Notifying patients about ED availability.
+  - Informing EDs about incoming patients.
+- **Dependencies**:
+  - System Database: Provides queue and patient data.
+  - Queue Management Module: Facilitates patient status updates.
+
+---
+
+#### Relationships
+1. **Authentication Module** enables secure access for all other modules.
+2. **Patient Interaction Module** interacts with the **Recommendation Engine**, **Queue Management Module**, and **System Database** to provide patient services.
+3. **Medical Staff Module** relies on the **System Database** and **Patient Interaction Module** for data access and updates.
+4. **Admin Module** connects with the **Authentication Module** and **System Database** for managing user profiles and access rights.
+5. **Call Center Module** collaborates with the **Queue Management Module** and **System Database** for real-time updates.
+
+
 ### 3.2. C&C View - Tristan
 #### Primary Presentation
 
