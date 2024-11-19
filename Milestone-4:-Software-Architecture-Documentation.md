@@ -90,7 +90,7 @@ By connecting patients, medical staff, and emergency departments, Mister Ed crea
 
 #### 2.1.2 Driving Requirements
 
-This section outlines the fundamental requirements for the Mister Ed system, encompassing functional requirements, quality attributes, and design constraints.
+This section outlines the fundamental requirements for the Mister Ed system including functional requirements, quality attributes, and design constraints.
 
 **Functional Requirements**
 
@@ -113,7 +113,7 @@ FR-3.  **Waitlist Management**:
 FR-4.  **Real-Time ED Information**:
 
 *   FR-4.1: The system must provide real-time information on ED capacity and wait times.
-*   FR-4.2: The system must update information based on the assessed severity of patient conditions.
+*   FR-4.2: The system must update wait times and waitlist positions based on the assessed severity of patient conditions.
 *   FR-4.3: Patients and call centre staff must be able to view ED information.
 
 FR-5.  **Patient Registration**:
