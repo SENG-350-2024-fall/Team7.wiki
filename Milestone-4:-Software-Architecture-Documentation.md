@@ -176,9 +176,8 @@ DC-3.  **Budget and Resources**:
 
 ### 2.2. Solution Background
 
-#### 2.2.1. Architectural Approaches - To be completed
+#### 2.2.1. Architectural Approaches - Lachlan Completed
 
-2.2.1 Architectural Approaches
 The architecture of the Mister Ed system is designed to balance scalability, usability, and security to address the system's core functional requirements and quality attributes. The architectural approaches adopted are as follows:
 
 1. Layered Architecture
