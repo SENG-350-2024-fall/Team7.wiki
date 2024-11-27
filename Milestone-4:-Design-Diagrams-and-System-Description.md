@@ -71,3 +71,9 @@ The use case model for the database actor was updated for this iteration as duri
 
 
 ## Deployment Diagram
+
+We updated our deployment diagram to include an External ED service in order to be able to communicate with the ED's to inform them that a patient is coming in.  Then we also realized that we wanted to include a Telephony API so that Call Center Employee's are able to call patients directly from the application.  
+
+![Use Case Diagram](https://github.com/SENG-350-2024-fall/Team7/blob/main/DeploymentDiagram.png)
+
+**Figure 2:** The updated Deployment Diagram including the External ED service and the Phone API.
