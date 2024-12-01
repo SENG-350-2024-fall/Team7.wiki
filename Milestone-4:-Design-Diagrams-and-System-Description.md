@@ -1,9 +1,4 @@
-The following sections describe the changes we made to the existing Mister Ed System Description and UML Diagrams. Each section explains why we made changes for this milestone, and, if we did make changes, describes how that section was changed.
-
-# System Description **THIS NEEDS TO BE CHANGED
-We decided that the following aspect of our system, although desirable in an ideal solution, would not be feasible for us to implement for this project.
-
-**Communicating with ED databases**: although this would be the ideal implementation for the system, we have decided that it isn't feasible for our system to communicate with external DBs. Instead, we will simulate communication by hard-coding wait times and capacity percentages.
+The following sections describe the changes we made to the existing Mister Ed UML Diagrams. Each section explains why we made changes for this milestone, and describes how that section was changed.
 
 # UML Diagrams
 
