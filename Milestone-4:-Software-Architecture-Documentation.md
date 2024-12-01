@@ -403,7 +403,7 @@ The Mister Ed system is composed of several interconnected modules, each respons
 
 **Recommendation Consistency:** If the system fails to generate an automated recommendation, the patient user has the option to prompt the system to retry, and to ask for a manual review from a medical staff member. This helps ensure that each patient is given an appropriate recommendation. 
 
-### 3.2. Allocation View
+### 3.3. Allocation View
 
 #### Primary Presentation
 
